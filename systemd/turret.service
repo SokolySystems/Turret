@@ -1,6 +1,6 @@
 [Unit]
 Description=Turret Gimbal Manager Service
-Documentation=https://github.com/luofang34/turret
+Documentation=https://github.com/SokolySystems/Turret
 After=network.target
 
 [Service]

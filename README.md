@@ -377,7 +377,7 @@ let observation = device.observe_blocking()?;
 With a recent [Rust](https://rustup.rs) installed:
 ```bash
 # Clone and build
-git clone https://github.com/luofang34/turret
+git clone https://github.com/SokolySystems/Turret
 cd turret
 cargo build --release
 ```

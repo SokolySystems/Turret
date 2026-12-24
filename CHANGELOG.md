@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- **Licensed under AGPL-3.0-or-later.** Versions up to 0.1.3 were published
+  under GPL-3.0 and stay available under it.
 - **Config format switched from YAML to TOML.** The daemon now loads
   `turret.toml` (not `turret.yaml`); the systemd unit, README, and
   internal docs are updated to match. Same `serde`-derived shape — the

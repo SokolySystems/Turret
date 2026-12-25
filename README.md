@@ -400,3 +400,10 @@ Falls back to common patterns: `/dev/ttyACM*`, `/dev/ttyUSB*`, `COM*`
 - **No device found**: Check USB connection and power
 - **Permission denied**: Add user to `dialout` group or use `sudo`
 - **Communication errors**: Verify 115200 baud rate and cable quality
+
+## License
+
+Copyright (C) 2026 Fang Luo.
+
+Turret is free software under the GNU Affero General Public License, version 3 or, at your
+option, any later version. The full text is in [LICENSE](LICENSE).
